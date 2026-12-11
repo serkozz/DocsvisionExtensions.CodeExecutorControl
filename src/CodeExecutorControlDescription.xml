@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Controls>
+    <Control Name="CodeExecutor" DisplayName="CodeExecutor">
+        <Properties>
+            <Property Type="Name" />
+            <Property Type="Visibility" />
+
+            <Property Name="Code" Category="BehaviorCategory" DataType="System.String" Editor="LargeTextEditor"/>
+            <Property Name="JsObjectConfig" Category="BehaviorCategory" DataType="System.String" Editor="LargeTextEditor"/>
+            <Property Name="ExecuteImmediately" Category="BehaviorCategory" DataType="System.Boolean" DefaultValue="false"/>
+            <Property Name="TimeoutMs"
+                Tooltip="Максимальное время ожидания загрузки ControlEvent.Sender"
+                DefaultValue="5000" Category="BehaviorCategory" DataType="System.Int32" />
+            <Property Name="PollingIntervalMs" Tooltip="Время между проверками ControlEvent.Sender"
+                DefaultValue="250" Category="BehaviorCategory" DataType="System.Int32" />
+            <Property Name="ControlEvent"
+                Tooltip="Пример: для события `On Click` Button button1: button1.click"
+                Category="BehaviorCategory" DataType="System.String" />
+        </Properties>
+        <Events>
+            <!-- <Event Name="Click" ResourceKey="ControlTypes_ClickEventProperty"/>   -->
+        </Events>
+    </Control>
+</Controls>
